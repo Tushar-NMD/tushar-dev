@@ -1,0 +1,1252 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+    background-color: #ffffff;
+    color: #24292f;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Header */
+header {
+    padding: 24px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Geist Mono', monospace;
+    font-size: 14px;
+    color: #24292f;
+    font-weight: 400;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+}
+
+nav a {
+    font-family: 'Geist Mono', monospace;
+    color: #656d76;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: #24292f;
+}
+
+/* Hero Section */
+.hero {
+    padding: 64px 0 28px;
+    text-align: center;
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 24px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.3) translateY(10%);
+}
+
+.hero h1 {
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 12px;
+    color: #24292f;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #656d76;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 16px;
+    color: #24292f;
+    margin-bottom: 24px;
+    line-height: 1.6;
+}
+
+/* Social Links */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 0;
+}
+
+.social-links a {
+    color: #656d76;
+    transition: color 0.2s;
+}
+
+.social-links a:hover {
+    color: #24292f;
+}
+
+/* Stats */
+.stats {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Geist Mono', monospace;
+    font-size: 14px;
+    color: #656d76;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.stat-item svg {
+    width: 16px;
+    height: 16px;
+}
+
+.separator {
+    margin: 0 4px;
+}
+
+/* Activity Section */
+.activity {
+    padding: 24px 0 40px;
+    background-color: #ffffff;
+}
+
+.activity h2 {
+    font-family: 'Geist Mono', monospace;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #656d76;
+    margin-bottom: 8px;
+}
+
+.activity-description {
+    font-size: 14px;
+    color: #656d76;
+    margin-bottom: 24px;
+}
+
+/* Contribution Graph */
+.contribution-graph {
+    margin-top: 20px;
+    width: 100%;
+}
+
+.months {
+    font-family: 'Geist Mono', monospace;
+    display: flex;
+    gap: 20px;
+    font-size: 11px;
+    color: #656d76;
+    margin-bottom: 8px;
+    padding-left: 0px;
+}
+
+.months span {
+    min-width: 40px;
+}
+
+.graph-container {
+    width: 100%;
+    overflow: hidden;
+}
+
+.graph-grid {
+    display: flex;
+    gap: 2px;
+    width: 100%;
+}
+
+.week {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex: 1;
+    min-width: 0;
+}
+
+.day {
+    width: 100%;
+    aspect-ratio: 1;
+    background-color: #ebedf0;
+    border-radius: 2px;
+}
+
+.day.level-1 {
+    background-color: #c6cbd1;
+}
+
+.day.level-2 {
+    background-color: #959da5;
+}
+
+.day.level-3 {
+    background-color: #6a737d;
+}
+
+.day.level-4 {
+    background-color: #24292f;
+}
+
+.legend {
+    font-family: 'Geist Mono', monospace;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    font-size: 11px;
+    color: #656d76;
+    margin-top: 12px;
+}
+
+.legend-colors {
+    display: flex;
+    gap: 3px;
+}
+
+.legend-box {
+    width: 11px;
+    height: 11px;
+    background-color: #ebedf0;
+    border-radius: 2px;
+}
+
+.legend-box.level-1 {
+    background-color: #c6cbd1;
+}
+
+.legend-box.level-2 {
+    background-color: #959da5;
+}
+
+.legend-box.level-3 {
+    background-color: #6a737d;
+}
+
+.legend-box.level-4 {
+    background-color: #24292f;
+}
+
+/* Section Styling */
+section {
+    padding: 60px 0;
+}
+
+section h2 {
+    font-family: 'Geist Mono', monospace;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #656d76;
+    margin-bottom: 8px;
+}
+
+.section-description {
+    font-size: 14px;
+    color: #656d76;
+    margin-bottom: 32px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.view-all {
+    font-family: 'Geist Mono', monospace;
+    font-size: 14px;
+    color: #656d76;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.view-all:hover {
+    color: #24292f;
+}
+
+/* Latest Videos Section */
+.video-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.video-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #d0d7de;
+    border-radius: 8px;
+    transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.video-item:hover {
+    border-color: #24292f;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.video-content {
+    flex: 1;
+}
+
+.video-item h3 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #24292f;
+    margin-bottom: 8px;
+}
+
+.video-date {
+    font-size: 14px;
+    color: #656d76;
+}
+
+.external-link {
+    color: #656d76;
+    text-decoration: none;
+    font-size: 20px;
+    margin-left: 16px;
+    transition: color 0.2s;
+}
+
+.external-link:hover {
+    color: #24292f;
+}
+
+/* Products Section */
+.products {
+    background-color: #ffffff;
+}
+
+.product-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.product-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 1px solid #d0d7de;
+    border-radius: 8px;
+    transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.product-item:hover {
+    border-color: #24292f;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.product-content {
+    flex: 1;
+}
+
+.product-item h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #24292f;
+    margin-bottom: 12px;
+}
+
+.product-item p {
+    font-size: 14px;
+    color: #656d76;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.product-link {
+    font-family: 'Geist Mono', monospace;
+    font-size: 14px;
+    color: #656d76;
+    text-decoration: none;
+}
+
+.product-link:hover {
+    text-decoration: underline;
+}
+
+/* Courses Section */
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 16px;
+}
+
+.course-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 1px solid #d0d7de;
+    border-radius: 8px;
+    transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.course-card:hover {
+    border-color: #24292f;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.course-icon {
+    font-size: 32px;
+    margin-right: 16px;
+}
+
+.course-content {
+    flex: 1;
+}
+
+.course-card h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #24292f;
+    margin-bottom: 12px;
+}
+
+.course-card p {
+    font-size: 14px;
+    color: #656d76;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.course-link {
+    font-family: 'Geist Mono', monospace;
+    font-size: 13px;
+    color: #656d76;
+    text-decoration: none;
+}
+
+.course-link:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    padding: 16px 24px 32px;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    max-width: 752px;
+    padding: 28px 0 0;
+    border-top: 1px solid #d0d7de;
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.footer-links a {
+    color: #656d76;
+    display: inline-flex;
+    align-items: center;
+    transition: color 0.2s;
+}
+
+.footer-links a:hover {
+    color: #24292f;
+}
+
+.copyright {
+    font-family: 'Geist Mono', monospace;
+    font-size: 14px;
+    color: #656d76;
+    white-space: nowrap;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    footer {
+        padding: 16px 16px 32px;
+    }
+
+    .hero {
+        padding: 36px 0 20px;
+    }
+
+    .hero .description br {
+        display: none;
+    }
+
+    .activity {
+        padding: 20px 0 32px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .months {
+        gap: 15px;
+    }
+
+    .months span {
+        min-width: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        gap: 16px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .description {
+        font-size: 14px;
+    }
+
+    section {
+        padding: 40px 0;
+    }
+}
+
+/* Work Experience Section */
+.experience {
+    padding: 48px 0;
+}
+
+.experience h2 {
+    margin: 0 0 24px;
+    font-family: 'Geist Mono', monospace;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #656d76;
+    text-align: left;
+}
+
+.experience-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.experience-card {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 20px 22px;
+    background: #ffffff;
+    border: 1px solid #d0d7de;
+    border-radius: 0;
+    transition: border-color 0.2s ease;
+}
+
+.experience-card:hover {
+    border-color: #57606a;
+}
+
+.experience-card .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 6px;
+}
+
+.experience-card h3 {
+    margin: 0;
+    font-family: 'Geist', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #24292f;
+}
+
+.experience-card .card-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.experience-card .remote-badge {
+    padding: 3px 8px;
+    border: 1px solid #d0d7de;
+    border-radius: 0;
+    background: #f6f8fa;
+    font-family: 'Geist Mono', monospace;
+    font-size: 11px;
+    line-height: 1.2;
+    color: #656d76;
+    white-space: nowrap;
+}
+
+.experience-card .card-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #8c959f;
+    text-decoration: none;
+    font-size: 15px;
+    line-height: 1;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.experience-card:hover .card-link,
+.experience-card .card-link:hover {
+    color: #24292f;
+    transform: translate(1px, -1px);
+}
+
+.experience-card .company {
+    margin: 0 0 4px;
+    font-family: 'Geist', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+    color: #24292f;
+}
+
+.experience-card .meta {
+    margin: 0 0 12px;
+    font-family: 'Geist Mono', monospace;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #8c959f;
+    text-align: left;
+}
+
+.experience-card .description {
+    margin: 0;
+    font-family: 'Geist', sans-serif;
+    font-size: 13.5px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #57606a;
+    text-align: left;
+    overflow-wrap: break-word;
+}
+
+/* Mobile Experience */
+@media (max-width: 600px) {
+    .experience {
+        padding: 36px 0;
+    }
+
+    .experience-card {
+        padding: 16px;
+    }
+
+    .experience-card .card-header {
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .experience-card h3 {
+        font-size: 15px;
+    }
+
+    .experience-card .remote-badge {
+        font-size: 10px;
+        padding: 2px 7px;
+    }
+
+    .experience-card .company {
+        font-size: 13px;
+    }
+
+    .experience-card .meta {
+        font-size: 11px;
+        margin-bottom: 10px;
+    }
+
+    .experience-card .description {
+        font-size: 13px;
+    }
+}
+
+/* Projects Section */
+.projects {
+    padding: 48px 0;
+}
+
+.projects h2 {
+    margin: 0 0 24px;
+    font-family: 'Geist Mono', monospace;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #656d76;
+    text-align: left;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 22px;
+    background-color: #ffffff;
+    border: 1px solid #d0d7de;
+    border-radius: 0;
+    transition: border-color 0.2s ease;
+    min-height: 196px;
+}
+
+.project-card:hover {
+    border-color: #57606a;
+}
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.project-title-wrap {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    min-width: 0;
+}
+
+.project-icon {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    color: #24292f;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+}
+
+.project-card h3 {
+    margin: 0;
+    font-family: 'Geist', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.35;
+    color: #24292f;
+}
+
+.project-card .card-link {
+    flex-shrink: 0;
+    color: #8c959f;
+    text-decoration: none;
+    font-size: 15px;
+    line-height: 1;
+    padding-top: 2px;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.project-card:hover .card-link,
+.project-card .card-link:hover {
+    color: #24292f;
+    transform: translate(1px, -1px);
+}
+
+.project-status {
+    flex-shrink: 0;
+    font-family: 'Geist Mono', monospace;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.4px;
+    color: #656d76;
+    border: 1px solid #d0d7de;
+    background: #f6f8fa;
+    padding: 3px 6px;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.project-description {
+    margin: 0 0 18px;
+    font-family: 'Geist', sans-serif;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: #57606a;
+}
+
+.tech-stack {
+    margin: auto 0 0;
+    font-family: 'Geist Mono', monospace;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #8c959f;
+}
+
+@media (max-width: 680px) {
+    .projects {
+        padding: 36px 0;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        padding: 16px;
+        min-height: auto;
+    }
+
+    .project-card h3 {
+        font-size: 15px;
+    }
+
+    .project-description {
+        font-size: 13px;
+    }
+
+    .tech-stack {
+        font-size: 11px;
+    }
+}
+
+/* Content Pages Styling */
+.content-page {
+    padding: 60px 0;
+    min-height: calc(100vh - 200px);
+}
+
+.content-page h1 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 40px;
+    color: #24292f;
+    text-align: left;
+}
+
+.content-text {
+    max-width: 720px;
+}
+
+.content-text p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #24292f;
+    margin-bottom: 24px;
+    text-align: justify;
+    text-align-last: left;
+    hyphens: auto;
+    word-spacing: 0.05em;
+}
+
+.content-text .intro-text {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 32px;
+    text-align: justify;
+    text-align-last: left;
+}
+
+.content-text strong {
+    font-weight: 600;
+    color: #24292f;
+}
+
+/* Mobile: Use left alignment instead of justified */
+@media (max-width: 768px) {
+    .content-page h1 {
+        font-size: 28px;
+    }
+
+    .content-text p,
+    .content-text .intro-text {
+        text-align: left;
+        text-align-last: left;
+    }
+
+    .content-text .intro-text {
+        font-size: 16px;
+    }
+}
+
+/* Skills Page */
+.skills-page {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: calc(100vh - 200px);
+    padding: 40px 0 48px;
+}
+
+.skills-container {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.skills-container h1 {
+    margin: 0 0 8px;
+    font-family: 'Geist Mono', monospace;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #656d76;
+    text-align: left;
+}
+
+.skills-description {
+    margin: 0 0 24px;
+    font-family: 'Geist', sans-serif;
+    font-size: 14px;
+    color: #656d76;
+}
+
+.skills-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.skill-card {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 22px;
+    background: #ffffff;
+    border: 1px solid #d0d7de;
+    border-radius: 0;
+    transition: border-color 0.2s ease;
+}
+
+.skill-card:hover {
+    border-color: #57606a;
+}
+
+.skill-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.skill-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+}
+
+.skill-icon {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    color: #24292f;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.skill-card h2 {
+    margin: 0;
+    font-family: 'Geist', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.35;
+    color: #24292f;
+}
+
+.skill-count {
+    flex-shrink: 0;
+    font-family: 'Geist Mono', monospace;
+    font-size: 11px;
+    color: #8c959f;
+}
+
+.skill-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-tag {
+    display: inline-block;
+    padding: 4px 9px;
+    background-color: #f6f8fa;
+    color: #24292f;
+    font-family: 'Geist Mono', monospace;
+    font-size: 12px;
+    line-height: 1.35;
+    border: 1px solid #d0d7de;
+    border-radius: 0;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.skill-tag:hover {
+    border-color: #57606a;
+    background-color: #ffffff;
+}
+
+/* Tablet / Mobile alignment with global .container */
+@media (max-width: 768px) {
+    .skills-container {
+        padding: 0 16px;
+    }
+
+    .skills-container h1 {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 680px) {
+    .skills-page {
+        padding: 32px 0 40px;
+    }
+
+    .skills-list {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .skill-card {
+        padding: 16px;
+    }
+
+    .skill-card h2 {
+        font-size: 14px;
+    }
+
+    .skill-items {
+        gap: 6px;
+    }
+
+    .skill-tag {
+        font-size: 11px;
+        padding: 3px 8px;
+    }
+}
+/* Education Page */
+.education-page {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    min-height: calc(100vh - 200px);
+    padding: 40px 0 48px;
+}
+
+.education-page .education-container {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.education-page .education-container h1 {
+    margin: 0 0 8px;
+    font-family: 'Geist Mono', monospace;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #656d76;
+    text-align: left;
+}
+
+.education-description {
+    margin: 0 0 24px;
+    font-family: 'Geist', sans-serif;
+    font-size: 14px;
+    color: #656d76;
+}
+
+.education-page .education-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.education-page .education-card {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 20px 22px;
+    background: #ffffff;
+    border: 1px solid #d0d7de;
+    border-radius: 0;
+    transition: border-color 0.2s ease;
+}
+
+.education-page .education-card:hover {
+    border-color: #57606a;
+}
+
+.education-page .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    gap: 16px;
+}
+
+.edu-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+}
+
+.edu-icon {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    color: #24292f;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.education-page .education-card h2 {
+    margin: 0;
+    font-family: 'Geist', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.35;
+    color: #24292f;
+}
+
+.education-page .duration {
+    flex-shrink: 0;
+    padding: 3px 8px;
+    border: 1px solid #d0d7de;
+    border-radius: 0;
+    background: #f6f8fa;
+    font-family: 'Geist Mono', monospace;
+    font-size: 11px;
+    line-height: 1.2;
+    color: #656d76;
+    white-space: nowrap;
+}
+
+.education-page .university {
+    margin: 0 0 5px;
+    font-family: 'Geist', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+    color: #24292f;
+}
+
+.education-page .meta {
+    margin: 0;
+    font-family: 'Geist Mono', monospace;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #8c959f;
+}
+
+/* Tablet / Mobile alignment with global .container */
+@media (max-width: 768px) {
+    .education-page .education-container {
+        padding: 0 16px;
+    }
+
+    .education-page .education-container h1 {
+        font-size: 14px;
+    }
+}
+
+/* Mobile: stack card header elements */
+@media (max-width: 600px) {
+    .education-page {
+        padding: 32px 0 40px;
+    }
+
+    .education-page .education-card {
+        padding: 16px;
+    }
+
+    .education-page .card-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .education-page .education-card h2 {
+        font-size: 15px;
+    }
+
+    .education-page .duration {
+        font-size: 10px;
+        padding: 2px 7px;
+    }
+
+    .education-page .university {
+        font-size: 13px;
+    }
+
+    .education-page .meta {
+        font-size: 11px;
+    }
+}
+
+.logo a {
+    color: #24292f;
+    text-decoration: none;
+}
+
+
